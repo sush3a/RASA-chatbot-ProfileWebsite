@@ -19,13 +19,10 @@ export default function About() {
           <div className={styles.card}>
             <h3>Hey, I'm Aii!</h3>
             <p>
-              A fresh cybersecurity graduate with a passion for making tech safer, smarter, and more
-              trustworthy. I've dipped my hands into blockchain development, ML on AWS, quality
-              assurance for real trading systems, and everything in between.
+            DevOps engineer in the making with a strong cybersecurity foundation and hands-on experience in AI chatbot testing, software validation, and IT auditing. 
             </p>
             <p style={{ marginTop: '0.8rem' }}>
-              When I'm not hunting vulnerabilities or writing smart contracts, I'm probably automating
-              test cases or deploying cloud models. My stack is weird and I love it. 🌼
+            Experienced with AWS cloud environments and Linux systems, focused on building secure, reliable, and automated infrastructure. Passionate about integrating security into development workflows (DevSecOps), with growing expertise in CI/CD pipelines, containerization, and infrastructure automation.
             </p>
             <div className={styles.tags}>
               {tags.map((t) => (
