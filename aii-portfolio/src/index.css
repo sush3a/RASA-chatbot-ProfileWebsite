@@ -1,0 +1,44 @@
+:root {
+  --yellow: #FFF3B0;
+  --yellow-mid: #FFE066;
+  --yellow-dark: #C9A800;
+  --pink: #FFD6E7;
+  --pink-mid: #FF9FC8;
+  --pink-dark: #B5185F;
+  --green: #D4EDDA;
+  --green-mid: #7EC8A0;
+  --green-dark: #1A6E3F;
+  --bg: #FFFDF6;
+  --card: #FFFFFF;
+  --text: #1a1a2e;
+  --muted: #6b6b8a;
+  --radius: 20px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: 'Nunito', sans-serif;
+  cursor: pointer;
+}
