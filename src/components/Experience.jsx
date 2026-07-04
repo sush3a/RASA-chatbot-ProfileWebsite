@@ -3,10 +3,21 @@ import styles from './Experience.module.css'
 // TODO: Update with your real experience details
 const timeline = [
   {
-    date: '2023 — 2024',
-    role: 'Blockchain Developer Intern',
-    org: '🏢 Tech Company · Kuala Lumpur',
+    date: 'June 2024 - December 2024',
+    role: 'Contract · Part Time Software Tester',
+    org: 'Millennium Radius Sdn Bhd · Kuala Lumpur',
     color: 'var(--yellow-mid)',
+    bullets: [
+      'Executed manual and automated test (Katalon) cases for financial trading modules',
+      'Documented and tracked 50+ bugs using Jira/Clickup with regression cycles',
+      'Collaborated with dev team for UAT sign-off and release readiness',
+    ],
+  },
+  {
+    date: 'March 2025 - July 2025',
+    role: 'Blockchain Developer Intern',
+    org: 'First Pavilion Global Berhad · Kuala Lumpur',
+    color: 'var(--pink-mid)',
     bullets: [
       'Developed and audited Solidity smart contracts for production DApps',
       'Integrated Web3.js wallet connectivity and transaction flows',
@@ -14,25 +25,14 @@ const timeline = [
     ],
   },
   {
-    date: '2024',
-    role: 'Software Tester — BSAS Trading System',
-    org: '🏢 Bursa Malaysia · Kuala Lumpur',
-    color: 'var(--pink-mid)',
-    bullets: [
-      'Executed manual and automated test cases for financial trading modules',
-      'Documented and tracked 50+ bugs using Jira with regression cycles',
-      'Collaborated with dev team for UAT sign-off and release readiness',
-    ],
-  },
-  {
-    date: '2024',
-    role: 'AWS ML Engineer (Certification Project)',
-    org: '☁ AWS Cloud · Self-Directed',
+    date: 'Sept Aug 2025 - Present',
+    role: 'Quality Assurance Analyst - AI Product Analyst',
+    org: 'Protech Synergy Sdn Bhd · Kuala Lumpur',
     color: 'var(--green-mid)',
     bullets: [
-      'Designed and deployed ML pipelines using AWS SageMaker and Lambda',
-      'Achieved AWS Certified Machine Learning – Specialty certification',
-      'Built real-time inference endpoints integrated with S3 and API Gateway',
+      'Developed automation test scenarios using Playwright',
+      'Designed and executed AI chatbot test strategies and test cases',
+      'Collaborated with developers on AI model refinement',
     ],
   },
 ]
