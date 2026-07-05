@@ -47,7 +47,7 @@ const INITIAL_MESSAGE = {
 const PROJECTS = [
   { label: 'Blockchain Archiv3', url: 'https://github.com/sush3a/blockchain-archiv3' },
   { label: 'QA Wiki', url: 'https://github.com/qa-wiki' },
-  { label: 'Steganography CNN', url: 'https://github.com/deStegAi' },
+  { label: 'Steganography CNN', url: 'https://github.com/sush3a/Image-Steganography-Malware-Detection-System-Using-CNN' },
   { label: 'Smart Contract NFT', url: 'https://github.com/' },
   { label: 'RASA Portfolio', url: 'https://github.com/sush3a/aii-portfolio' },
   { label: 'ML Pipeline', url: 'https://github.com/' },

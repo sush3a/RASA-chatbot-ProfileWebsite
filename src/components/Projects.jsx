@@ -111,8 +111,7 @@ const projects = [
     title: 'Image Steganography Malware Detection System Using CNN',
     desc: 'Final Year Project: Developed a CNN-based system to detect hidden malware in images. Achieved 95% accuracy on test dataset. Implemented data preprocessing, model training, and evaluation using Python and TensorFlow. Integrated the model into a user-friendly interface for real-time scanning of image files.',
     techs: [{ label: 'Python', color: 'pink' }, { label: 'Deep Learning', color: 'pink' }, { label: 'UI/UX', color: 'pink' }],
-    github: 'https://github.com/deStegAi',
-    demo: 'https://your-demo.netlify.app',
+    github: 'https://github.com/sush3a/Image-Steganography-Malware-Detection-System-Using-CNN',
   },
   {
     thumbClass: 'smart',
