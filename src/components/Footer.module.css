@@ -1,6 +1,6 @@
 .footer {
   background: var(--text);
-  color: #aaa;
+  color: #f1d8ea;
   text-align: center;
   padding: 2.5rem 2rem;
   font-size: 0.88rem;
@@ -14,6 +14,6 @@
 
 .sub {
   font-size: 0.78rem;
-  color: #666;
+  color: #666666;
   margin-top: 0.3rem;
 }

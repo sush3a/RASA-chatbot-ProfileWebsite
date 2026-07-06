@@ -1,28 +1,8 @@
-# Aii Portfolio
+# Built-in Chatbot Portfolio Web Template
 
-This is my personal portfolio project showcasing QA testing, automation, and web development skills.
+This is for my personal portfolio showcasing my projects and career journey in an interactive wayyyy.
 
-## 🚀 About
-
-A QA-focused portfolio demonstrating:
-- Manual Testing
-- Automation Testing (Selenium / Playwright / Katalon)
-- API Testing
-- Security Testing basics
-- Documentation of QA knowledge
-
-## 🧪 Tech Stack
-
+## Tech Stack
 - HTML, CSS, JavaScript
 - React (Vite)
 - Git & GitHub
-
-## 📌 Purpose
-
-To demonstrate real QA skills, test design thinking, and automation capability.
-
-## 🔗 Tools
-
-- Selenium
-- Playwright
-- Katalon Studio

@@ -11,7 +11,6 @@ import Chatbot from './components/Chatbot'
 import Footer from './components/Footer'
 
 export default function App() {
-  // Scroll-fade observer
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {

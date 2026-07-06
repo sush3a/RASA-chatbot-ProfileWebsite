@@ -30,18 +30,13 @@
   width: 100%;
 }
 
-.text { flex: 1; min-width: 280px; }
-
-.badge {
-  display: inline-block;
-  background: var(--yellow);
-  color: var(--yellow-dark);
-  font-weight: 700;
-  font-size: 0.82rem;
-  padding: 0.3rem 1rem;
-  border-radius: 50px;
-  margin-bottom: 1rem;
-  letter-spacing: 0.05em;
+.text {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.1rem;
 }
 
 .name {
@@ -49,45 +44,44 @@
   font-size: clamp(2.8rem, 6vw, 4.5rem);
   font-weight: 800;
   line-height: 1.05;
-  margin-bottom: 0.5rem;
-}
-
-.hi {
-  color: var(--muted);
-  font-size: 0.55em;
-  font-weight: 400;
-  display: block;
+  margin: 0;
 }
 
 .typing {
-  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1.1rem;
   font-weight: 600;
   color: var(--pink-dark);
-  margin-bottom: 1.4rem;
   min-height: 1.6rem;
+  margin: 0;
 }
 
-.cursor {
-  animation: blink 0.8s step-end infinite;
-}
-
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
+@keyframes wave {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  10% { transform: rotate(14deg); }
+  20% { transform: rotate(-8deg); }
+  30% { transform: rotate(14deg); }
+  40% { transform: rotate(-4deg); }
 }
 
 .desc {
   color: var(--muted);
   font-size: 1rem;
-  line-height: 1.7;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
   max-width: 480px;
-  margin-bottom: 2rem;
+  margin: 0;
 }
 
 .btns {
   display: flex;
   gap: 0.8rem;
   flex-wrap: wrap;
+  margin-top: 0.4rem;
 }
 
 .btnPrimary {
@@ -129,7 +123,7 @@
 .socials {
   display: flex;
   gap: 0.8rem;
-  margin-top: 1.4rem;
+  margin-top: 0;
 }
 
 .socialBtn {
@@ -169,7 +163,6 @@
   animation: morph 6s ease-in-out infinite;
 }
 
-/* If using a real photo, uncomment and use this class */
 .photo {
   width: 260px;
   height: 260px;
@@ -210,7 +203,6 @@
   50% { opacity: 0.4; }
 }
 
-/* Shared fade-in animation (triggered by IntersectionObserver in App.jsx) */
 :global(.fade-in) {
   opacity: 0;
   transform: translateY(24px);
