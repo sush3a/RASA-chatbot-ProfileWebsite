@@ -17,7 +17,7 @@ const GlobeIcon = () => (
 )
 
 const thumbIcons = {
-  blockchain: (
+  portfolio: (
     <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
       <rect x="2" y="7" width="6" height="6" rx="1" />
       <rect x="16" y="7" width="6" height="6" rx="1" />
@@ -31,7 +31,7 @@ const thumbIcons = {
   //     <circle cx="12" cy="12" r="4" />
   //   </svg>
   // ),
-  qa: (
+  game: (
     <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
       <path d="M9 3h6M10 3v5l-4 7v4h12v-4l-4-7V3" />
       <circle cx="12" cy="15" r="1" />
@@ -43,15 +43,15 @@ const thumbIcons = {
       <path d="m9 12 2 2 4-4" />
     </svg>
   ),
-  smart: (
-    <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-      <polyline points="14 2 14 8 20 8" />
-      <line x1="16" y1="13" x2="8" y2="13" />
-      <line x1="16" y1="17" x2="8" y2="17" />
-      <polyline points="10 9 9 9 8 9" />
-    </svg>
-  ),
+  // smart: (
+  //   <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+  //     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+  //     <polyline points="14 2 14 8 20 8" />
+  //     <line x1="16" y1="13" x2="8" y2="13" />
+  //     <line x1="16" y1="17" x2="8" y2="17" />
+  //     <polyline points="10 9 9 9 8 9" />
+  //   </svg>
+  // ),
   // portfolio: (
   //   <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
   //     <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
@@ -82,14 +82,14 @@ const Bubble = ({ className }) => (
 )
 
 const projects = [
-  {
-    thumbClass: 'blockchain',
-    title: 'Blockchain Archiv3 App',
-    desc: 'Decentralized, tamper-proof e-book and Web3.js. Every vote is immutable on the Ethereum blockchain.',
-    techs: [{ label: 'Solidity', color: 'yellow' }, { label: 'Web3.js', color: 'yellow' }, { label: 'React', color: 'yellow' }],
-    github: 'https://github.com/sush3a/blockchain-archiv3',
-    demo: 'https://your-demo.netlify.app',
-  },
+  // {
+  //   thumbClass: 'blockchain',
+  //   title: 'Blockchain Archiv3 App',
+  //   desc: 'Decentralized, tamper-proof e-book and Web3.js. Every vote is immutable on the Ethereum blockchain.',
+  //   techs: [{ label: 'Solidity', color: 'yellow' }, { label: 'Web3.js', color: 'yellow' }, { label: 'React', color: 'yellow' }],
+  //   github: 'https://github.com/sush3a/blockchain-archiv3',
+  //   demo: 'https://your-demo.netlify.app',
+  // },
   // {
   //   thumbClass: 'ml',
   //   title: 'To be confirmed',
@@ -98,14 +98,7 @@ const projects = [
   //   github: 'https://github.com/',
   //   demo: null,
   // },
-  {
-    thumbClass: 'qa',
-    title: 'QA Wiki - Guide to Testing',
-    desc: 'Comprehensive guide for software testing, including manual and Automated regression tests, bug reports, and edge-case coverage.',
-    techs: [{ label: 'Katalon Studio', color: 'blue' }, { label: 'Playwright', color: 'blue' }, { label: 'Selenium', color: 'blue' }],
-    github: 'https://github.com/qa-wiki',
-    demo: null,
-  },
+  
   {
     thumbClass: 'cyber',
     title: 'Image Steganography Malware Detection System Using CNN',
@@ -113,13 +106,22 @@ const projects = [
     techs: [{ label: 'Python', color: 'pink' }, { label: 'Deep Learning', color: 'pink' }, { label: 'UI/UX', color: 'pink' }],
     github: 'https://github.com/sush3a/Image-Steganography-Malware-Detection-System-Using-CNN',
   },
+
   {
-    thumbClass: 'smart',
-    title: 'Smart Contract Marketplace',
-    desc: 'NFT marketplace with royalty splits and escrow using audited Solidity contracts. Gas-optimized and secure.',
-    techs: [{ label: 'Solidity', color: 'yellow' }, { label: 'Hardhat', color: 'yellow' }, { label: 'OpenZeppelin', color: 'yellow' }],
-    github: 'https://github.com/',
-    demo: 'https://your-demo.netlify.app',
+    thumbClass: 'game',
+    title: 'Pokedle - Pokemon Wordle game',
+    desc: 'Develo a web based wordle game in Pokemon concept to practice the CI/CD and batch job update.',
+    techs: [{ label: 'Js', color: 'blue' }, { label: 'Flask', color: 'blue' }, { label: 'Apscheduler', color: 'blue' }],
+    github: 'https://github.com/sush3a/Pokedle',
+    demo: null,
+  },
+  {
+    thumbClass: 'portfolio',
+    title: 'Profile Website Template with Rule-Based Chatbot',
+    desc: 'Built a responsive personal profile website to showcase my background, certifications, skills, and projects.',
+    techs: [{ label: 'React Js', color: 'yellow' }, { label: 'Python', color: 'yellow' }, { label: 'HTML', color: 'yellow' }],
+    github: 'https://github.com/sush3a/RASA-chatbot-ProfileWebsite',
+    demo: null,
   },
   // {
   //   thumbClass: 'portfolio',

@@ -1,8 +1,11 @@
-# Built-in Chatbot Portfolio Web Template
+# React JS Portfolio
 
-This is for my personal portfolio showcasing my projects and career journey in an interactive wayyyy.
+This is my personal portfolio project showcasing skills, backgrounds and certifications.
 
-## Tech Stack
 - HTML, CSS, JavaScript
 - React (Vite)
 - Git & GitHub
+
+`npm run dev`
+
+`npm run build`

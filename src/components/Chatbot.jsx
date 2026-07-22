@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 import styles from './Chatbot.module.css'
 
 const BOT_AVATAR = 'src/assets/bot-avatar.png'
-const RESUME_PATH = '/Aii_Resume.pdf'
+const RESUME_PATH = 'src/assets/Ainisa_Resume.pdf'
 
 const MailIcon = () => (
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -54,16 +54,15 @@ const PROJECTS = [
 ]
 
 const CERTIFICATIONS = [
-  { id: 'aws', label: 'AWS ML Engineer - Associate', image: '/cert-aws-ml.png', desc: 'Earned in 2024. Validates ability to build, train, tune, and deploy ML models on AWS.' },
-  { id: 'degree', label: 'B.Sc. Cybersecurity', image: '/cert-degree.png', desc: 'Bachelor of Science in Cybersecurity. Comprehensive study of network security, ethical hacking, and digital forensics.' },
-  { id: 'blockchain', label: 'Certified Blockchain Developer', image: '/cert-blockchain.png', desc: 'Certified in developing decentralized applications, smart contracts, and Web3 integrations.' },
-  { id: 'isc2', label: 'ISC2 CC', image: '/cert-isc2.png', desc: 'ISC2 Certified in Cybersecurity, covering security principles, incident response, and risk management.' },
+  { id: 'AWS ML', label: 'AWS ML Engineer - Associate', image: '/cert-aws-ml.png', desc: 'Earned in 2025. Validates ability to build, train, tune, and deploy ML models on AWS.' },
+  { id: 'Degree - Cybersec', label: 'B.Sc. Cybersecurity', image: '/cert-degree.png', desc: 'Bachelor of Computer System in Computer System Security. Comprehensive study of network security, and ethical hacking.' },
+  { id: 'IT Automation', label: 'Google IT Automation', image: '/google.png', desc: 'Completed online Professional Certificate in automation scripting with Python. Involving Operation System and Cloud Configurations.' }
 ]
 
 const EXPERIENCES = [
-  { id: 'tester', label: 'Contract Software Tester', role: 'Software Tester (Contract)', period: '2023 - 2024', desc: 'Performed manual and automated testing on trading systems at Bursa Malaysia. Designed test cases, executed regression suites, and reported bugs using Jira. Collaborated with developers to ensure high-quality releases of financial software.' },
-  { id: 'blockchain-dev', label: 'Blockchain Developer', role: 'Blockchain Developer', period: '2022 - 2023', desc: 'Developed decentralized voting applications using Solidity and Web3.js. Audited smart contracts for security vulnerabilities and implemented gas-optimized solutions on Ethereum.' },
-  { id: 'current', label: 'Current Position', role: 'Cybersecurity & ML Engineer', period: '2024 - Present', desc: 'Currently focusing on AI-driven cybersecurity solutions. Developing CNN-based steganography detection systems and deploying ML pipelines on AWS SageMaker. Open to new opportunities!' },
+  { id: 'tester', label: 'Contract Software Tester', role: 'Software Tester (Contract)', period: 'June2024 - Oct2024', desc: 'Performed manual and automated testing on trading systems at Bursa Malaysia. Designed automation test cases using Katalon, executed API testing using Postman and regression suites, and reported bugs using Jira. Collaborated with developers to ensure high-quality releases of financial software.' },
+  { id: 'blockchain-dev', label: 'Blockchain Developer', role: 'Blockchain Developer', period: 'March2025 - July2025', desc: 'Developed decentralized voting applications using Solidity and Web3.js. Audited smart contracts for security vulnerabilities and implemented gas-optimized solutions on Ethereum.' },
+  { id: 'current', label: 'Current Position', role: 'Quality Analyst - AI chatbot and Automation', period: 'Sept2025 - Present', desc: 'Currently focusing on AI-driven solutions. Developing automation test scripts for web (Playwright) and mobile (Maestro/Appium) application. Open to new opportunities!' },
 ]
 
 const QUICK_REPLIES = ['Certifications', 'Projects', 'Contact', 'Experience', 'Resume']
@@ -295,12 +294,12 @@ export default function Chatbot() {
                         <div className={styles.resumeInfo}>
                           <span className={styles.resumeIcon}>📄</span>
                           <div>
-                            <div className={styles.resumeTitle}>Aii_Resume.pdf</div>
+                            <div className={styles.resumeTitle}>Ainisa_Resume.pdf</div>
                             <div className={styles.resumeSub}>Official Curriculum Vitae</div>
                           </div>
                         </div>
-                        <a href={RESUME_PATH} download="Aii_Resume.pdf" className={styles.downloadBtn}>
-                          Download Resume 🌸
+                        <a href={RESUME_PATH} download="Ainisa_Resume.pdf" className={styles.downloadBtn}>
+                          Download Resume 
                         </a>
                       </div>
                     )}

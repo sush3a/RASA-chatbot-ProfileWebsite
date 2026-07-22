@@ -7,20 +7,15 @@ const certs = [
     issuer: 'UniKL MIIT · 2025',
   },
   {
-    logo: 'src/assets/blockchain.png',
-    name: 'Certified Blockchain Developer - Training',
-    issuer: 'Blockchain Council · 2025',
+    logo: 'src/assets/google.png',
+    name: 'Google IT Automation with Python',
+    issuer: 'Google · 2025',
   },
   {
     logo: 'src/assets/aws.png',
     name: 'AWS Certified ML Specialty',
     issuer: 'Amazon Web Services · 2025',
-  },
-  {
-    logo: 'src/assets/isc2.png',
-    name: 'ISC2 CC - Cybersecurity Certificate',
-    issuer: 'ISC2 · 2026',
-  },
+  }
 ]
 
 export default function Certifications() {
