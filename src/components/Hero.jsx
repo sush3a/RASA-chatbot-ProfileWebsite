@@ -102,7 +102,7 @@ export default function Hero() {
             >
               More Info
             </button>
-            <a className={styles.btnGreen} href="src/assets/resume.pdf" download>
+            <a className={styles.btnGreen} href="src/assets/Ainisa_Resume.pdf" download>
               <DownloadIcon /> Download Resume
             </a>
           </div>
